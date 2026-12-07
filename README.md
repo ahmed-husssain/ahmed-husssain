@@ -25,7 +25,7 @@
 |:--------|:-----------|:------:|
 | **[Online Art Gallery](https://gallrex.runasp.net)** — Real-time auction engine with SignalR & concurrency control | `ASP.NET Core` · `SQL Server` · `SignalR` | [Live](https://gallrex.runasp.net) |
 | **[Shifa Management](https://github.com/ahmed-husssain/ShifaMangementSystem)** — Clinical operations & atomic invoicing system | `PostgreSQL` · `Supabase` · `Android` | Production |
-| **[Hotel Management System](https://github.com/ahmed-husssain/HotelMS)** — Full-stack hotel reservation, guest check-in & room management system | `Full-Stack` · `REST APIs` · `Cloud` | Active |
+| **[Hotel Management System](https://github.com/ahmed-husssain/HotelMS)** — Full-stack hotel reservation, guest check-in & room management system | `Full-Stack` · `REST APIs` · `Cloud` | [Live](https://stayza.web.app/) |
 
 ---
 
