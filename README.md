@@ -1,41 +1,35 @@
-<div align="center">
-
-# Syed Ahmed Hussain
-**C# · ASP.NET Core · SQL Server · React**
-
-[![Website](https://img.shields.io/badge/Portfolio-ahmeddev.web.app-0d0d0d?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmeddev.web.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-ahmed-hussain/)
-[![Email](https://img.shields.io/badge/Email-ahmedhusssain117%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedhusssain117@gmail.com)
-
-</div>
-
----
+### Full-Stack & .NET Developer building reliable web applications, REST APIs, and database-driven systems with C#, ASP.NET Core, SQL Server, and React.
 
 ### Current Focus
-* **Building:** Real-time web systems with **C# & ASP.NET Core**
-* **Delivered:** Android clinical & billing app for **Shifa Home Health Care** (in daily production)
-* **Achievements:** **1st Place Winner** @ Aptech Tech Olympics Season 1 · **Runner-Up** @ Aptech Vision 2025
-* **Education:** BS Software Engineering (BSSE) @ Virtual University of Pakistan
+* **Open to Work:** Full-time backend / .NET / full-stack roles and freelance web projects.
+* **Production Work:** Maintaining clinical operations, care plan renewals, and automated billing software for **Shifa Home Health Care**.
+* **Achievements:** 1st Place @ Aptech Tech Olympics Season 1 · Runner-Up @ Aptech Vision 2025.
 
----
+### Projects
 
-### Featured Projects
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Online Art Gallery** | Art marketplace with live SignalR bidding, RowVersion concurrency checks, and auto-closing auctions | `ASP.NET Core` · `EF Core` · `SQL Server` · `SignalR` | [Live](https://gallrex.runasp.net) |
+| **Stayza (HotelMS)** | Hotel booking and operations system across 4 properties with 5-min checkout holds and 30% Safepay deposits | `React` · `Node.js` · `Express` · `MongoDB` · `Socket.IO` | [Live](https://stayza.web.app) |
+| **Shifa Management** | Clinical intake, 14-day care plan renewals, and duplicate-free invoicing app in daily use | `PostgreSQL` · `Supabase` · `Row-Level Security` | [Repo](https://github.com/ahmed-husssain/ShifaMangementSystem) |
 
-| Project | Tech Stack | Status |
-|:--------|:-----------|:------:|
-| **[Online Art Gallery](https://gallrex.runasp.net)** — Real-time auction engine with SignalR & concurrency control | `ASP.NET Core` · `SQL Server` · `SignalR` | [Live](https://gallrex.runasp.net) |
-| **[Shifa Management](https://github.com/ahmed-husssain/ShifaMangementSystem)** — Clinical operations & atomic invoicing system | `PostgreSQL` · `Supabase` · `Android` | Production |
-| **[Hotel Management System](https://github.com/ahmed-husssain/HotelMS)** — Full-stack hotel reservation, guest check-in & room management system | `Full-Stack` · `REST APIs` · `Cloud` | [Live](https://stayza.web.app/) |
+### Open Source Contributions
 
----
+| Repository | Contributions | Merged PRs |
+| :--- | :--- | :---: |
+| **[webadderallorg/Recordly](https://github.com/webadderallorg/Recordly)** | Fixed audio/video export sync, decode queue deadlocks, and Whisper caption guards | [6 PRs](https://github.com/webadderallorg/Recordly/pulls?q=is%3Apr+author%3Aahmed-husssain+is%3Amerged) |
+| **[Clubedge/create-clubedge-app](https://github.com/Clubedge/create-clubedge-app)** | Added CLI `doctor` conflict checks, upgrade version preservation, and scaffolding rollback safety | [6 PRs](https://github.com/Clubedge/create-clubedge-app/pulls?q=is%3Apr+author%3Aahmed-husssain+is%3Amerged) |
+| **[morluto/rea](https://github.com/morluto/rea)** | Added CLI stdin JSON support and fixed JS/Android code analysis edge cases | [4 PRs](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Aahmed-husssain+is%3Amerged) |
+| **[ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)** | Fixed posting guard CSS invisibility checks, scraping edge cases, and CLI install paths | [11 PRs](https://github.com/ai-job-search-dev/ai-job-search/pulls?q=is%3Apr+author%3Aahmed-husssain+is%3Amerged) |
 
-### Stack
-`C#` · `ASP.NET Core` · `EF Core` · `SQL Server` · `PostgreSQL` · `React` · `JavaScript` · `Git` · `Postman`
+### Tech Stack
+* **Backend & APIs:** C#, .NET, ASP.NET Core, EF Core, Node.js, Express, SignalR, Socket.IO, REST APIs
+* **Databases:** SQL Server, PostgreSQL, Supabase (RLS), MongoDB
+* **Frontend:** React, Tailwind CSS, JavaScript, HTML/CSS
+* **Tools & Auth:** Git, GitHub, Postman, OAuth 2.0, JWT, Safepay
 
----
-
-<div align="center">
-
-**[ahmeddev.web.app](https://ahmeddev.web.app/)** · **[ahmedhusssain117@gmail.com](mailto:ahmedhusssain117@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/syed-ahmed-hussain/)**
-
-</div>
+### Let's Connect
+Based in Karachi and open to remote or on-site roles. Feel free to reach out.
+* **Portfolio:** [ahmeddev.web.app](https://ahmeddev.web.app/)
+* **LinkedIn:** [linkedin.com/in/syed-ahmed-hussain](https://www.linkedin.com/in/syed-ahmed-hussain/)
+* **Email:** [ahmedhusssain117@gmail.com](mailto:ahmedhusssain117@gmail.com)
