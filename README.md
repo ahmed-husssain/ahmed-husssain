@@ -9,7 +9,7 @@
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **Online Art Gallery** | Art marketplace with live SignalR bidding, RowVersion concurrency checks, and auto-closing auctions | `ASP.NET Core` · `EF Core` · `SQL Server` · `SignalR` | [Live](https://gallrex.runasp.net) |
+| **Online Art Gallery** | Art marketplace with live SignalR bidding, RowVersion concurrency checks, and auto-closing auctions | `ASP.NET Core` · `EF Core` · `SQL Server` · `SignalR` | [Live](http://gallrex.runasp.net) |
 | **Stayza (HotelMS)** | Hotel booking and operations system across 4 properties with 5-min checkout holds and 30% Safepay deposits | `React` · `Node.js` · `Express` · `MongoDB` · `Socket.IO` | [Live](https://stayza.web.app) |
 | **Shifa Management** | Clinical intake, 14-day care plan renewals, and duplicate-free invoicing app in daily use | `PostgreSQL` · `Supabase` · `Row-Level Security` | [Repo](https://github.com/ahmed-husssain/ShifaMangementSystem) |
 
