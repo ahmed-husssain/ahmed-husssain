@@ -23,8 +23,8 @@
 | **[ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)** | Fixed posting guard CSS invisibility checks, scraping edge cases, and CLI install paths | [11 PRs](https://github.com/ai-job-search-dev/ai-job-search/pulls?q=is%3Apr+author%3Aahmed-husssain+is%3Amerged) |
 
 ### Tech Stack
-* **Backend & APIs:** C#, .NET, ASP.NET Core, EF Core, Node.js, Express, SignalR, Socket.IO, REST APIs
-* **Databases:** SQL Server, PostgreSQL, Supabase (RLS), MongoDB
+* **Backend & APIs:** C#, .NET, ASP.NET Core, EF Core, SignalR, Socket.IO, REST APIs
+* **Databases:** SQL Server, PostgreSQL, Supabase (RLS)
 * **Frontend:** React, Tailwind CSS, JavaScript, HTML/CSS
 * **Tools & Auth:** Git, GitHub, Postman, OAuth 2.0, JWT, Safepay
 
