@@ -1,17 +1,18 @@
-### Full-Stack & .NET Developer building reliable web applications, REST APIs, and database-driven systems with C#, ASP.NET Core, SQL Server, and React.
+### Junior .NET / Backend Developer focused on C#, ASP.NET Core, EF Core, SQL Server, and reliable REST APIs.
 
 ### Current Focus
-* **Open to Work:** Full-time backend / .NET / full-stack roles and freelance web projects.
-* **Production Work:** Maintaining clinical operations, care plan renewals, and automated billing software for **Shifa Home Health Care**.
+* **Open to Work:** Junior .NET/backend roles, full-stack opportunities, and scoped freelance API work.
+* **Production Work:** Delivered a healthcare operations and billing application for **Shifa Home Health Care** during a four-month software development contract.
 * **Achievements:** 1st Place @ Aptech Tech Olympics Season 1 · Runner-Up @ Aptech Vision 2025.
 
 ### Projects
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **DevTask API** | Task management REST API with JWT authentication, role-based access and validated endpoints | `C#` · `ASP.NET Core` · `EF Core` · `SQL Server` | [Repo](https://github.com/ahmed-husssain/DevTask.Api) |
 | **Online Art Gallery** | Art marketplace with live SignalR bidding, RowVersion concurrency checks, and auto-closing auctions | `ASP.NET Core` · `EF Core` · `SQL Server` · `SignalR` | [Live](http://gallrex.runasp.net) |
+| **Shifa Management** | Clinical intake, configurable care plans, and concurrency-safe PostgreSQL invoicing in daily use | `PostgreSQL` · `Supabase` · `Row-Level Security` | [Repo](https://github.com/ahmed-husssain/ShifaMangementSystem) |
 | **Stayza (HotelMS)** | Hotel booking and operations system across 4 properties with 5-min checkout holds and 30% Safepay deposits | `React` · `Node.js` · `Express` · `MongoDB` · `Socket.IO` | [Live](https://stayza.web.app) |
-| **Shifa Management** | Clinical intake, 14-day care plan renewals, and duplicate-free invoicing app in daily use | `PostgreSQL` · `Supabase` · `Row-Level Security` | [Repo](https://github.com/ahmed-husssain/ShifaMangementSystem) |
 
 ### Open Source Contributions
 
