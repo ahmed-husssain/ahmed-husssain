@@ -1,4 +1,4 @@
-### Junior .NET / Backend Developer focused on C#, ASP.NET Core, EF Core, SQL Server, and reliable REST APIs.
+### I build software for real-world workflows, with a focus on reliable backend systems, data integrity, and solving problems that matter.
 
 ### Current Focus
 * **Open to Work:** Junior .NET/backend roles, full-stack opportunities, and scoped freelance API work.
